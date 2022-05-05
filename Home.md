@@ -15,9 +15,9 @@ Computadores, internet e programação. Desenvolvimento web HTML.
 ## Módulo 2 (mar/abr 2022)
 Fluxogramas, condicionais e loops. Javascript, interações, variáveis, comparadores. 
 
-#### [Aula 01](https://github.com/pedroCervi/nucleo-tec-online-mtst/wiki/%5BM%C3%B3dulo-02%5D-Aula-01)
-#### [Aula 02](https://github.com/pedroCervi/nucleo-tec-online-mtst/wiki/%5BM%C3%B3dulo-02%5D-Aula-02)
-#### [Aula 03](https://github.com/pedroCervi/nucleo-tec-online-mtst/wiki/%5BM%C3%B3dulo-02%5D-Aula-03)
+#### [Aula 01 - Revisão de HTML e fluxogramas](https://github.com/pedroCervi/nucleo-tec-online-mtst/wiki/%5BM%C3%B3dulo-02%5D-Aula-01)
+#### [Aula 02 - Fluxogramas](https://github.com/pedroCervi/nucleo-tec-online-mtst/wiki/%5BM%C3%B3dulo-02%5D-Aula-02)
+#### [Aula 03 - Fluxogramas e condicionais](https://github.com/pedroCervi/nucleo-tec-online-mtst/wiki/%5BM%C3%B3dulo-02%5D-Aula-03)
 #### [Aula 04 - Introdução ao Javascript](https://github.com/pedroCervi/nucleo-tec-online-mtst/wiki/%5BM%C3%B3dulo-02%5D-Aula-04)
 #### [Aula 05](https://github.com/pedroCervi/nucleo-tec-online-mtst/wiki/%5BM%C3%B3dulo-02%5D-Aula-05)
 #### [Aula 06](https://github.com/pedroCervi/nucleo-tec-online-mtst/wiki/%5BM%C3%B3dulo-02%5D-Aula-06)
